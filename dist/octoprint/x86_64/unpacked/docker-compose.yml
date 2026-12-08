@@ -1,0 +1,82 @@
+version: "3.8"
+
+services:
+  octoprint-fe2131art:
+    # Official OctoPrint image, release 2.0.2 (image
+    # tag 2.0.2; 3D printer web interface, AGPL-3.0,
+    # web port 80 via the image's HAProxy frontend).
+    # This is the upstream project's own primary
+    # "octoprint/octoprint" image on Docker Hub,
+    # published for amd64 and arm64. The pinned tag
+    # is the newest version-pinned image upstream has
+    # published (OctoPrint 2.0.3 was released
+    # 2026-12-08 but had no image yet when packaged).
+    # The official "minimal" variant is deliberately
+    # not used: it installs the octoprint executable
+    # under its /octoprint volume
+    # (/octoprint/plugins/bin), so bind-mounting an
+    # empty TOS data folder over /octoprint would hide
+    # the executable and the container could not
+    # start (verified live). In this primary image
+    # the executable is installed system-wide and
+    # /octoprint holds only data and plugins, exactly
+    # as upstream's volume design intends.
+    image: octoprint/octoprint:2.0.2
+    container_name: octoprint-fe2131art
+    hostname: octoprint
+    restart: unless-stopped
+    volumes:
+      # Everything lives under /octoprint, the image's
+      # own declared VOLUME: the basedir
+      # (/octoprint/octoprint) with config, users and
+      # print files, plus installed plugins
+      # (/octoprint/plugins). Mounting the TOS data
+      # folder there keeps all of it in that single
+      # folder; back it up with the rest of the NAS
+      # data.
+      - /Volume1/DockerAppData/octoprint-fe2131art/data:/octoprint
+    # Web interface (HAProxy in the image listens on
+    # port 80 and fronts OctoPrint). The webcam
+    # streamer is not enabled (ENABLE_MJPG_STREAMER
+    # is left unset, its upstream default is false)
+    # and no camera device is mapped.
+    ports:
+      - "18145:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: override — the image runs as root as
+    # upstream ships it (no User in the image config;
+    # its s6 init supervises OctoPrint and HAProxy).
+    # No entrypoint/command override — the image's
+    # own /init starts the services itself. No
+    # external database is needed. No devices are
+    # passed through, so USB serial printers and
+    # webcams connected to the NAS cannot be used
+    # directly; a printer must be reachable over the
+    # network (for example through a network serial
+    # bridge). The .lang discloses this.
+    #
+    # Authentication: no account or default password
+    # is packaged. On first start OctoPrint presents
+    # a setup wizard to create the administrator
+    # account; the owner must complete it immediately
+    # after installing, before anyone else. TOS
+    # serves the app over plain HTTP, so credentials
+    # travel unencrypted on the LAN. The .lang says
+    # to complete the setup immediately, use it only
+    # on a trusted LAN and never expose it to the
+    # internet, in all 26 languages.
+    healthcheck:
+      # The image ships no HEALTHCHECK. Probe the web
+      # root on loopback with the image's Python, with
+      # proxy variables unset so they cannot divert it.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY python3 -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:80/', timeout=4).status==200 else 1)\""]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18145
+    protocol: http

@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the OctoPrint TOS 7 Docker application.
+# File name MUST be: octoprint.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint 是 TerraMaster NAS 上的 3D 打印机网页界面：在浏览器中上传和管理打印文件、监控和控制打印。基于官方 OctoPrint 容器镜像打包（AGPL-3.0），单个容器；设置、用户和打印文件保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。本包不预置账户或默认密码：首次启动时设置向导会要求您创建管理员账户，请在安装后立即完成，赶在任何人之前。它通过普通 HTTP 提供服务，凭据以未加密方式传输；请仅在可信局域网中使用，切勿暴露到互联网。连接到 NAS 的 USB 串口打印机和摄像头不会透传到容器，因此打印机必须可通过网络访问（例如经网络串口桥）。"
+
+[zh-hk]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint 是 TerraMaster NAS 上的 3D 印表機網頁介面：在瀏覽器中上傳和管理列印檔案、監控和控制列印。基於官方 OctoPrint 容器映像打包（AGPL-3.0），單個容器；設定、使用者和列印檔案保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。本包不預置帳戶或預設密碼：首次啟動時設定精靈會要求您建立管理員帳戶，請在安裝後立即完成，趕在任何人之前。它透過普通 HTTP 提供服務，憑據以未加密方式傳輸；請僅在可信區域網路中使用，切勿暴露到網際網路。連接到 NAS 的 USB 串口印表機和攝影機不會透傳到容器，因此印表機必須可透過網路存取（例如經網路串口橋）。"
+
+[en-us]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint is the web interface for your 3D printer on your TerraMaster NAS: upload and manage print files, and monitor and control prints from your browser. Packaged from the official OctoPrint container image (AGPL-3.0), a single container; settings, users and print files are stored in the TOS data folder, so back it up with the rest of your NAS data. No account or default password is packaged: on first start a setup wizard creates the administrator account, so complete it immediately after installing, before anyone else. It is served over plain HTTP and credentials travel unencrypted; use it only on a trusted LAN and never expose it to the internet. USB serial printers and webcams connected to the NAS are not passed through to the container, so a printer must be reachable over the network (for example through a network serial bridge)."
+
+[ko-kr]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint는 TerraMaster NAS에서 사용하는 3D 프린터 웹 인터페이스입니다. 브라우저에서 인쇄 파일을 업로드하고 관리하며 인쇄를 모니터링하고 제어할 수 있습니다. 공식 OctoPrint 컨테이너 이미지(AGPL-3.0)로 패키징된 단일 컨테이너이며, 설정, 사용자, 인쇄 파일은 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. 계정이나 기본 비밀번호는 포함되어 있지 않습니다. 첫 실행 시 설정 마법사가 관리자 계정을 만들므로 설치 직후 다른 누구보다 먼저 완료하십시오. 일반 HTTP로 제공되어 자격 증명이 암호화되지 않은 상태로 전송됩니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오. NAS에 연결된 USB 시리얼 프린터와 웹캠은 컨테이너로 전달되지 않으므로 프린터는 네트워크로 접근할 수 있어야 합니다(예: 네트워크 시리얼 브리지 사용). 이미지에는 내장 웹캠 스트리머도 없습니다."
+
+[ja-jp]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint は TerraMaster NAS 上の 3D プリンター用ウェブインターフェースです。ブラウザから印刷ファイルのアップロードと管理、印刷の監視と制御ができます。公式 OctoPrint コンテナイメージ（AGPL-3.0）でパッケージングした単一コンテナで、設定・ユーザー・印刷ファイルは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。アカウントや既定のパスワードは含まれていません。初回起動時にセットアップウィザードが管理者アカウントを作成するので、インストール直後に誰よりも先に完了してください。平文 HTTP で提供され、認証情報は暗号化されずに送信されます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。NAS に接続した USB シリアルプリンターやウェブカメラはコンテナに透過されません。そのためプリンターはネットワーク経由で到達できる必要があります（例：ネットワークシリアルブリッジ）。"
+
+[de-de]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint ist die Weboberfläche für Ihren 3D-Drucker auf Ihrem TerraMaster NAS: Laden Sie Druckdateien hoch, verwalten Sie sie und überwachen und steuern Sie Drucke im Browser. Gepackt aus dem offiziellen OctoPrint-Container-Image (AGPL-3.0), ein einzelner Container; Einstellungen, Benutzer und Druckdateien liegen im TOS-Datenordner, sichern Sie ihn mit den übrigen NAS-Daten. Es ist kein Konto und kein Standardpasswort enthalten: Beim ersten Start erstellt ein Einrichtungsassistent das Administratorkonto, schließen Sie ihn sofort nach der Installation ab, vor allen anderen. Der Dienst läuft über einfaches HTTP, Zugangsdaten werden unverschlüsselt übertragen; nutzen Sie ihn nur in einem vertrauenswürdigen LAN und geben Sie ihn niemals ins Internet frei. An das NAS angeschlossene USB-Seriell-Drucker und Webcams werden nicht an den Container durchgereicht, ein Drucker muss daher über das Netzwerk erreichbar sein (z. B. über eine Netzwerk-Seriell-Brücke)."
+
+[fr-fr]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint est l'interface web de votre imprimante 3D sur votre NAS TerraMaster : téléversez et gérez vos fichiers d'impression, surveillez et contrôlez vos impressions depuis le navigateur. Empaqueté à partir de l'image conteneur officielle d'OctoPrint (AGPL-3.0), un seul conteneur ; les réglages, les utilisateurs et les fichiers d'impression sont stockés dans le dossier de données TOS, sauvegardez-le avec le reste des données du NAS. Aucun compte ni mot de passe par défaut n'est inclus : au premier démarrage, un assistant crée le compte administrateur, terminez-le immédiatement après l'installation, avant tout le monde. Le service est en HTTP simple et les identifiants circulent sans chiffrement ; utilisez-le uniquement sur un LAN de confiance et ne l'exposez jamais à internet. Les imprimantes série USB et webcams branchées au NAS ne sont pas transmises au conteneur : l'imprimante doit être joignable par le réseau (par exemple via un pont série réseau) ."
+
+[it-it]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint è l'interfaccia web per la tua stampante 3D sul NAS TerraMaster: carica e gestisci i file di stampa, monitora e controlla le stampe dal browser. Pacchettizzato dall'immagine container ufficiale di OctoPrint (AGPL-3.0), un singolo container; impostazioni, utenti e file di stampa sono nella cartella dati TOS, eseguine il backup con il resto dei dati del NAS. Nessun account o password predefinita è incluso: al primo avvio una procedura guidata crea l'account amministratore, completala subito dopo l'installazione, prima di chiunque altro. È servito in HTTP semplice e le credenziali viaggiano non cifrate; usalo solo su una LAN fidata e non esporlo mai a internet. Stampanti seriali USB e webcam collegate al NAS non vengono passate al container, quindi la stampante deve essere raggiungibile in rete (ad esempio tramite un bridge seriale di rete)."
+
+[es-es]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint es la interfaz web para tu impresora 3D en tu NAS TerraMaster: sube y gestiona archivos de impresión, y supervisa y controla las impresiones desde el navegador. Empaquetado desde la imagen de contenedor oficial de OctoPrint (AGPL-3.0), un solo contenedor; los ajustes, usuarios y archivos de impresión se guardan en la carpeta de datos de TOS, haz copia de seguridad junto con el resto de datos del NAS. No incluye ninguna cuenta ni contraseña predeterminada: en el primer arranque un asistente crea la cuenta de administrador, complétalo inmediatamente después de instalar, antes que nadie. Se sirve por HTTP simple y las credenciales viajan sin cifrar; úsalo solo en una LAN de confianza y nunca lo expongas a internet. Las impresoras serie USB y cámaras web conectadas al NAS no se pasan al contenedor, así que la impresora debe ser accesible por red (por ejemplo mediante un puente serie de red)."
+
+[hu-hu]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "Az OctoPrint a 3D nyomtató webes felülete a TerraMaster NAS-on: nyomtatási fájlok feltöltése és kezelése, a nyomtatások figyelése és vezérlése a böngészőből. A hivatalos OctoPrint konténerképből (AGPL-3.0) csomagolva, egyetlen konténer; a beállítások, felhasználók és nyomtatási fájlok a TOS adatmappában vannak, készítsen róluk biztonsági másolatot a NAS többi adatával együtt. Fiók és alapértelmezett jelszó nincs mellékelve: első indításkor egy telepítővarázsló hozza létre a rendszergazdai fiókot, fejezze be azonnal a telepítés után, mindenki más előtt. Egyszerű HTTP-n érhető el, a hitelesítő adatok titkosítatlanul utaznak; csak megbízható LAN-on használja, és soha ne tegye ki az internetre. A NAS-hoz csatlakoztatott USB-soros nyomtatók és webkamerák nem kerülnek át a konténerbe, ezért a nyomtatónak hálózaton elérhetőnek kell lennie (például hálózati soros hídon át)."
+
+[pl-pl]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint to interfejs webowy drukarki 3D na NAS TerraMaster: przesyłaj i zarządzaj plikami wydruku oraz monitoruj i kontroluj wydruki z przeglądarki. Spakowane z oficjalnego obrazu kontenera OctoPrint (AGPL-3.0), jeden kontener; ustawienia, użytkownicy i pliki wydruku są w folderze danych TOS, twórz jego kopię zapasową wraz z resztą danych NAS. Nie zawiera konta ani domyślnego hasła: przy pierwszym uruchomieniu kreator tworzy konto administratora, ukończ go natychmiast po instalacji, przed wszystkimi innymi. Usługa działa po zwykłym HTTP, a dane logowania są przesyłane bez szyfrowania; używaj jej tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Drukarki szeregowe USB i kamery internetowe podłączone do NAS nie są przekazywane do kontenera, więc drukarka musi być osiągalna przez sieć (np. przez sieciowy most szeregowy)."
+
+[tr-tr]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint, TerraMaster NAS'ınızdaki 3D yazıcınız için web arayüzüdür: baskı dosyalarını yükleyin ve yönetin, baskıları tarayıcıdan izleyin ve kontrol edin. Resmi OctoPrint konteyner görüntüsünden (AGPL-3.0) paketlenmiştir, tek konteyner; ayarlar, kullanıcılar ve baskı dosyaları TOS veri klasöründe saklanır, NAS'ın diğer verileriyle birlikte yedekleyin. Hesap veya varsayılan parola paketlenmemiştir: ilk başlatmada bir kurulum sihirbazı yönetici hesabını oluşturur, kurulumdan hemen sonra herkesten önce tamamlayın. Düz HTTP üzerinden sunulur ve kimlik bilgileri şifrelenmeden iletilir; yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. NAS'a bağlı USB seri yazıcılar ve web kameraları konteynere aktarılmaz, bu yüzden yazıcı ağ üzerinden erişilebilir olmalıdır (örneğin ağ seri köprüsüyle)."
+
+[ru-ru]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint — веб-интерфейс вашего 3D-принтера на NAS TerraMaster: загружайте и управляйте файлами печати, следите за печатью и управляйте ею из браузера. Упаковано из официального минимального контейнерного образа OctoPrint (AGPL-3.0), один контейнер; настройки, пользователи и файлы печати хранятся в папке данных TOS, делайте её резервную копию вместе с остальными данными NAS. Учётная запись и пароль по умолчанию не прилагаются: при первом запуске мастер настройки создаёт учётную запись администратора, завершите его сразу после установки, раньше всех. Служба работает по обычному HTTP, учётные данные передаются без шифрования; используйте только в доверенной локальной сети и никогда не открывайте в интернет. USB-последовательные принтеры и веб-камеры, подключённые к NAS, в контейнер не пробрасываются, поэтому принтер должен быть доступен по сети (например, через сетевой последовательный мост); в минимальном образе также нет встроенного стримера веб-камеры."
+
+[pt-pt]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "O OctoPrint é a interface web da sua impressora 3D no NAS TerraMaster: carregue e gira ficheiros de impressão e monitorize e controle impressões a partir do navegador. Empacotado a partir da imagem de contentor oficial do OctoPrint (AGPL-3.0), um único contentor; definições, utilizadores e ficheiros de impressão ficam na pasta de dados TOS, faça cópia de segurança com o resto dos dados do NAS. Não inclui conta nem palavra-passe predefinida: no primeiro arranque, um assistente cria a conta de administrador, conclua-o imediatamente após a instalação, antes de qualquer outra pessoa. É servido por HTTP simples e as credenciais viajam sem encriptação; use apenas numa LAN de confiança e nunca o exponha à internet. Impressoras série USB e webcams ligadas ao NAS não são passadas para o contentor, por isso a impressora tem de ser acessível pela rede (por exemplo através de uma ponte série de rede)."
+
+[cs-cz]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint je webové rozhraní pro vaši 3D tiskárnu na NAS TerraMaster: nahrávejte a spravujte tiskové soubory a sledujte a ovládejte tisky z prohlížeče. Zabaleno z oficiálního obrazu kontejneru OctoPrint (AGPL-3.0), jeden kontejner; nastavení, uživatelé a tiskové soubory jsou ve složce dat TOS, zálohujte ji se zbytkem dat NAS. Neobsahuje žádný účet ani výchozí heslo: při prvním spuštění vytvoří průvodce účet správce, dokončete jej ihned po instalaci, dříve než kdokoli jiný. Služba běží přes prosté HTTP a přihlašovací údaje se přenášejí nešifrovaně; používejte ji pouze v důvěryhodné LAN a nikdy ji nevystavujte internetu. USB sériové tiskárny a webkamery připojené k NAS se do kontejneru nepředávají, takže tiskárna musí být dostupná přes síť (například přes síťový sériový můstek)."
+
+[da-dk]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint er webgrænsefladen til din 3D-printer på din TerraMaster NAS: upload og administrer print-filer, og overvåg og styr print fra browseren. Pakket fra det officielle OctoPrint (AGPL-3.0), én container; indstillinger, brugere og print-filer ligger i TOS-datamappen, sikkerhedskopier den sammen med resten af NAS-dataene. Der er ingen konto eller standardadgangskode med: ved første start opretter en opsætningsguide administratorkontoen, gennemfør den straks efter installation, før alle andre. Den serveres over almindelig HTTP, og loginoplysninger sendes ukrypteret; brug den kun på et betroet LAN, og udsæt den aldrig for internettet. USB-serielle printere og webcams tilsluttet NAS'en sendes ikke videre til containeren, så en printer skal kunne nås via netværket (f.eks. via en netværks-seriel-bro)."
+
+[nl-nl]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint is de webinterface voor je 3D-printer op je TerraMaster NAS: upload en beheer printbestanden en bewaak en bedien prints vanuit je browser. Verpakt vanuit de officiële OctoPrint (AGPL-3.0), één container; instellingen, gebruikers en printbestanden staan in de TOS-gegevensmap, maak er een back-up van met de rest van de NAS-gegevens. Er is geen account of standaardwachtwoord meegeleverd: bij de eerste start maakt een installatiewizard het beheerdersaccount, voltooi die meteen na installatie, vóór iedereen anders. De dienst draait via gewone HTTP en inloggegevens reizen onversleuteld; gebruik hem alleen op een vertrouwd LAN en stel hem nooit bloot aan internet. USB-seriële printers en webcams die op de NAS zijn aangesloten worden niet doorgegeven aan de container, dus een printer moet via het netwerk bereikbaar zijn (bijvoorbeeld via een netwerk-seriële brug)."
+
+[nb-no]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint er webgrensesnittet for 3D-skriveren din på TerraMaster NAS-en: last opp og administrer utskriftsfiler, og overvåk og styr utskrifter fra nettleseren. Pakket fra det offisielle OctoPrint (AGPL-3.0), én container; innstillinger, brukere og utskriftsfiler ligger i TOS-datamappen, sikkerhetskopier den sammen med resten av NAS-dataene. Ingen konto eller standardpassord er inkludert: ved første oppstart oppretter en oppsettveiviser administratorkontoen, fullfør den umiddelbart etter installasjon, før alle andre. Den serveres over vanlig HTTP, og påloggingsopplysninger sendes ukryptert; bruk den kun på et pålitelig LAN og eksponer den aldri mot internett. USB-serielle skrivere og webkameraer koblet til NAS-en sendes ikke videre til containeren, så en skriver må være tilgjengelig over nettverket (for eksempel via en nettverks-seriell bro)."
+
+[sv-se]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint är webbgränssnittet för din 3D-skrivare på din TerraMaster NAS: ladda upp och hantera utskriftsfiler och övervaka och styr utskrifter från webbläsaren. Paketerat från den officiella OctoPrint (AGPL-3.0), en container; inställningar, användare och utskriftsfiler finns i TOS-datamappen, säkerhetskopiera den med resten av NAS-data. Inget konto eller standardlösenord ingår: vid första start skapar en installationsguide administratörskontot, slutför den omedelbart efter installation, före alla andra. Den serveras över vanlig HTTP och inloggningsuppgifter skickas okrypterat; använd den endast på ett betrott LAN och exponera den aldrig mot internet. USB-seriella skrivare och webbkameror anslutna till NAS:en skickas inte vidare till containern, så en skrivare måste nås via nätverket (till exempel via en nätverks-seriell brygga)."
+
+[el-gr]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "Το OctoPrint είναι η διεπαφή ιστού για τον 3D εκτυπωτή σας στο TerraMaster NAS: ανεβάστε και διαχειριστείτε αρχεία εκτύπωσης και παρακολουθήστε και ελέγξτε εκτυπώσεις από το πρόγραμμα περιήγησης. Συσκευασμένο από την επίσημη εικόνα κοντέινερ του OctoPrint (AGPL-3.0), ένα κοντέινερ· οι ρυθμίσεις, οι χρήστες και τα αρχεία εκτύπωσης βρίσκονται στον φάκελο δεδομένων TOS, δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Δεν περιλαμβάνεται λογαριασμός ή προεπιλεγμένος κωδικός: κατά την πρώτη εκκίνηση ένας οδηγός δημιουργεί τον λογαριασμό διαχειριστή, ολοκληρώστε τον αμέσως μετά την εγκατάσταση, πριν από οποιονδήποτε άλλον. Παρέχεται μέσω απλού HTTP και τα διαπιστευτήρια ταξιδεύουν χωρίς κρυπτογράφηση· χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Οι σειριακοί εκτυπωτές USB και οι κάμερες web που συνδέονται στο NAS δεν μεταφέρονται στο κοντέινερ, επομένως ο εκτυπωτής πρέπει να είναι προσβάσιμος μέσω δικτύου (π.χ. μέσω γέφυρας σειριακής δικτύου)· η εικόνα δεν έχει ούτε ενσωματωμένο streamer κάμερας web."
+
+[ro-ro]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint este interfața web pentru imprimanta 3D pe NAS-ul TerraMaster: încărcați și gestionați fișiere de imprimare și monitorizați și controlați imprimările din browser. Ambalat din imaginea oficială de container OctoPrint (AGPL-3.0), un singur container; setările, utilizatorii și fișierele de imprimare sunt în folderul de date TOS, faceți o copie de rezervă împreună cu restul datelor NAS. Nu include niciun cont sau parolă implicită: la prima pornire, un asistent creează contul de administrator, finalizați-l imediat după instalare, înaintea oricui altcuiva. Este servit prin HTTP simplu, iar datele de autentificare călătoresc necriptate; folosiți-l doar într-o rețea LAN de încredere și nu îl expuneți niciodată la internet. Imprimantele seriale USB și camerele web conectate la NAS nu sunt transmise containerului, așa că imprimanta trebuie să fie accesibilă prin rețea (de exemplu printr-o punte serială de rețea)."
+
+[th-th]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint คืออินเทอร์เฟซเว็บสำหรับเครื่องพิมพ์ 3 มิติบน TerraMaster NAS ของคุณ: อัปโหลดและจัดการไฟล์พิมพ์ และตรวจสอบและควบคุมการพิมพ์จากเบราว์เซอร์ บรรจุจากอิมเมจคอนเทนเนอร์ อย่างเป็นทางการของ OctoPrint (AGPL-3.0) คอนเทนเนอร์เดียว การตั้งค่า ผู้ใช้ และไฟล์พิมพ์อยู่ในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ ไม่มีบัญชีหรือรหัสผ่านเริ่มต้นรวมอยู่: เมื่อเริ่มครั้งแรก ตัวช่วยตั้งค่าจะสร้างบัญชีผู้ดูแลระบบ โปรดทำให้เสร็จทันทีหลังติดตั้ง ก่อนใครก็ตาม ให้บริการผ่าน HTTP ธรรมดาและข้อมูลรับรองเดินทางโดยไม่เข้ารหัส ใช้เฉพาะบน LAN ที่เชื่อถือได้และอย่าเปิดสู่อินเทอร์เน็ต เครื่องพิมพ์อนุกรม USB และเว็บแคมที่เชื่อมต่อกับ NAS จะไม่ถูกส่งต่อไปยังคอนเทนเนอร์ ดังนั้นเครื่องพิมพ์ต้องเข้าถึงได้ผ่านเครือข่าย (เช่น ผ่านบริดจ์อนุกรมเครือข่าย) อิมเมจ ไม่มีตัวสตรีมเว็บแคมในตัวเช่นกัน"
+
+[vi-vn]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint là giao diện web cho máy in 3D trên NAS TerraMaster của bạn: tải lên và quản lý tệp in, theo dõi và điều khiển quá trình in từ trình duyệt. Đóng gói từ hình ảnh container chính thức của OctoPrint (AGPL-3.0), một container duy nhất; cài đặt, người dùng và tệp in nằm trong thư mục dữ liệu TOS, hãy sao lưu cùng phần còn lại của dữ liệu NAS. Không kèm tài khoản hay mật khẩu mặc định: khi khởi động lần đầu, trình hướng dẫn sẽ tạo tài khoản quản trị viên, hãy hoàn thành ngay sau khi cài đặt, trước bất kỳ ai khác. Dịch vụ chạy qua HTTP thường và thông tin đăng nhập truyền không mã hóa; chỉ dùng trên LAN tin cậy và không bao giờ phơi ra internet. Máy in nối tiếp USB và webcam kết nối với NAS không được chuyển vào container, vì vậy máy in phải truy cập được qua mạng (ví dụ qua cầu nối nối tiếp mạng)."
+
+[id-id]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint adalah antarmuka web untuk printer 3D Anda di NAS TerraMaster: unggah dan kelola berkas cetak, serta pantau dan kendalikan pencetakan dari peramban. Dikemas dari image kontainer resmi OctoPrint (AGPL-3.0), satu kontainer; pengaturan, pengguna, dan berkas cetak berada di folder data TOS, cadangkan bersama data NAS lainnya. Tidak ada akun atau kata sandi default yang disertakan: pada awal pertama, wizard penyiapan membuat akun administrator, selesaikan segera setelah pemasangan, sebelum siapa pun. Layanan ini disajikan melalui HTTP biasa dan kredensial berjalan tanpa enkripsi; gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Printer serial USB dan webcam yang terhubung ke NAS tidak diteruskan ke kontainer, jadi printer harus dapat dijangkau melalui jaringan (misalnya melalui jembatan serial jaringan)."
+
+[ar-sa]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint هي واجهة الويب لطابعتك ثلاثية الأبعاد على NAS TerraMaster: حمّل ملفات الطباعة وأدرها وراقب الطباعة وتحكم بها من المتصفح. مُعبأة من صورة حاوية الرسمية لـ OctoPrint (AGPL-3.0)، حاوية واحدة؛ الإعدادات والمستخدمون وملفات الطباعة في مجلد بيانات TOS، انسخه احتياطيًا مع بقية بيانات NAS. لا يوجد حساب أو كلمة مرور افتراضية مضمنة: عند أول تشغيل ينشئ معالج الإعداد حساب المسؤول، أكمله فورًا بعد التثبيت قبل أي شخص آخر. تُقدَّم عبر HTTP عادي وتنتقل بيانات الاعتماد دون تشفير؛ استخدمها فقط على شبكة LAN موثوقة ولا تعرضها أبدًا للإنترنت. طابعات USB التسلسلية وكاميرات الويب المتصلة بـ NAS لا تُمرَّر إلى الحاوية، لذا يجب أن تكون الطابعة قابلة للوصول عبر الشبكة (مثلًا عبر جسر تسلسلي شبكي)."
+
+[he-il]
+name = "OctoPrint"
+auth = "__PUBLISHER__"
+descript = "OctoPrint הוא ממשק האינטרנט למדפסת התלת־ממד שלך ב-NAS TerraMaster: העלה ונהל קובצי הדפסה, ועקוב אחר הדפסות ושלוט בהן מהדפדפן. ארוז מתמונת המכולה הרשמית של OctoPrint (AGPL-3.0), מכולה אחת; ההגדרות, המשתמשים וקובצי ההדפסה נמצאים בתיקיית הנתונים של TOS, גבה אותה עם שאר נתוני ה-NAS. לא כלולים חשבון או סיסמת ברירת מחדל: בהפעלה הראשונה אשף התקנה יוצר את חשבון המנהל, השלם אותו מיד לאחר ההתקנה, לפני כל אחד אחר. השירות מוגש ב-HTTP רגיל ופרטי הכניסה עוברים ללא הצפנה; השתמש בו רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט. מדפסות טוריות USB ומצלמות רשת המחוברות ל-NAS אינן מועברות למכולה, ולכן המדפסת חייבת להיות נגישה דרך הרשת (למשל דרך גשר טורי רשתי)."
